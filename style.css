@@ -25,6 +25,8 @@ body {
 }
 header { background: #2e7d4f; color: #fff; padding: 20px 16px; }
 header a { color: #fff; text-decoration: none; font-weight: 700; font-size: 22px; font-family: Georgia, "Times New Roman", serif; }
+header a.logo { display: inline-flex; align-items: center; gap: 12px; }
+header a.logo img { display: block; height: 56px; width: auto; }
 header nav { margin-top: 6px; display: flex; gap: 16px; flex-wrap: wrap; font-size: 15px; }
 header nav a { font: inherit; font-weight: 500; opacity: 0.9; }
 main { max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; }
